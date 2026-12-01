@@ -1,0 +1,53 @@
+name: Confluence study - download intraday data
+
+on:
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "Symbols, space-separated (empty = NVDA ANT MU SNDK AMD PLTR GEV ORCL GOOG CVX WMT SPY QQQ)"
+        type: string
+        default: ""
+      start:
+        description: "First day, YYYY-MM-DD"
+        type: string
+        default: "2025-01-01"
+  push:
+    branches: [main]
+    paths:
+      - confluence_data.py
+      - .github/workflows/confluence-data.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: confluence-data
+  cancel-in-progress: false
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Download 5-minute bars with pre-market
+        run: python confluence_data.py
+        env:
+          PYTHONUNBUFFERED: "1"
+          SYMBOLS: ${{ inputs.symbols }}
+          START: ${{ inputs.start }}
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      - name: Commit the data
+        run: |
+          git config user.name "data bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/analysis/confluence-data
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Confluence study: intraday data $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
