@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-04 21:55 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
+Updated 2026-12-08 02:07 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
 Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positions), `<account>_equity.csv` (account value per day vs SPY).
 
 ## Breakout bot (stocks + crypto)
@@ -8,7 +8,7 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 | | |
 |---|---|
 | Account value | $100,836.27 (+0.0% today) |
-| Since 12 Oct 2026 | +0.8% (SPY -6.4%) |
+| Since 12 Oct 2026 | +0.8% (SPY -7.3%) |
 | Worst drop from a high | -2.5% |
 | Closed trades | 29, win 66%, avg +0.21R, profit factor 1.23, $+844.92 |
 | Open positions | 0 ($+0.00 not yet realised, 0% invested) |
@@ -40,29 +40,30 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 
 | | |
 |---|---|
-| Account value | $96,909.24 (-0.2% today) |
-| Since 15 Oct 2026 | -3.1% (SPY -5.7%) |
-| Worst drop from a high | -5.9% |
-| Closed trades | 49, win 39%, avg +0.08R, profit factor 0.67, $-4,770.28 |
-| Open positions | 13 ($+1,219.90 not yet realised, 97% invested) |
+| Account value | $95,317.36 (-1.8% today) |
+| Since 15 Oct 2026 | -4.7% (SPY -6.6%) |
+| Worst drop from a high | -7.4% |
+| Closed trades | 50, win 38%, avg +0.06R, profit factor 0.67, $-4,775.23 |
+| Open positions | 14 ($-377.77 not yet realised, 100% invested) |
 
 **Open positions**
 
 | Symbol | Opened by | Since | Entry | Now | Stop | P/L | R |
 |---|---|---|---|---|---|---|---|
-| AAPL | deck Gap up up | 2026-11-12 | 357.07 | 344.86 | 338.04 | $-36.62 (-3.4%) | -0.64 |
-| ACN | deck Symmetrical triangle up | 2026-12-04 | 256.38 | 255.88 | 228.38 | $-25.50 (-0.2%) | -0.02 |
-| BRK.B | deck Gap up up | 2026-11-11 | 578.64 | 583.06 | 559.61 | $+61.94 (+0.8%) | +0.23 |
-| CMCSA | deck Harami up | 2026-11-05 | 25.06 | 24.46 | 23.10 | $-218.66 (-2.4%) | -0.30 |
-| COST | deck Gap up up | 2026-11-05 | 1067.22 | 1107.55 | 1014.34 | $+282.30 (+3.8%) | +0.76 |
-| GILD | deck Triple bottom up | 2026-11-25 | 177.81 | 175.77 | 170.16 | $-14.24 (-1.1%) | -0.27 |
-| LLY | deck Gap up up | 2026-11-10 | 1412.69 | 1424.39 | 1333.22 | $+58.53 (+0.8%) | +0.15 |
-| MDLZ | deck Gap up up | 2026-11-10 | 66.35 | 66.20 | 64.69 | $-19.15 (-0.2%) | -0.09 |
-| PANW | deck Gap up up | 2026-12-04 | 470.70 | 465.94 | 386.45 | $-71.40 (-1.0%) | -0.06 |
-| RTX | deck Symmetrical triangle up | 2026-12-01 | 199.48 | 206.26 | 196.25 | $+427.37 (+3.4%) | +2.10 |
-| TSLA | deck Harami up | 2026-11-10 | 374.80 | 405.32 | 338.15 | $+701.96 (+8.1%) | +0.83 |
-| UPS | deck Harami up | 2026-11-25 | 110.64 | 118.72 | 105.67 | $+8.09 (+7.3%) | +1.63 |
-| WMT | deck Gap up up | 2026-11-10 | 126.04 | 127.00 | 123.03 | $+65.28 (+0.8%) | +0.32 |
+| AAPL | deck Gap up up | 2026-11-12 | 357.17 | 348.24 | 338.04 | $-26.80 (-2.5%) | -0.47 |
+| ACN | deck Symmetrical triangle up | 2026-12-04 | 256.38 | 247.95 | 228.38 | $-429.93 (-3.3%) | -0.30 |
+| BRK.B | deck Gap up up | 2026-11-11 | 578.47 | 576.09 | 559.61 | $-33.36 (-0.4%) | -0.13 |
+| CMCSA | deck Harami up | 2026-11-05 | 25.08 | 25.07 | 23.10 | $-3.58 (-0.0%) | -0.00 |
+| COST | deck Gap up up | 2026-11-05 | 1067.34 | 1091.00 | 1014.34 | $+165.60 (+2.2%) | +0.45 |
+| DHR | deck Descending triangle up | 2026-12-07 | 231.54 | 233.58 | 227.08 | $+22.44 (+0.9%) | +0.46 |
+| GILD | deck Triple bottom up | 2026-11-25 | 177.80 | 174.00 | 170.16 | $-26.57 (-2.1%) | -0.50 |
+| LLY | deck Gap up up | 2026-11-10 | 1412.90 | 1425.93 | 1333.22 | $+65.14 (+0.9%) | +0.16 |
+| MDLZ | deck Gap up up | 2026-11-10 | 66.35 | 65.94 | 64.69 | $-53.30 (-0.6%) | -0.25 |
+| PANW | deck Gap up up | 2026-12-04 | 470.70 | 463.08 | 386.45 | $-114.30 (-1.6%) | -0.09 |
+| RTX | deck Symmetrical triangle up | 2026-12-01 | 199.52 | 203.16 | 196.25 | $+229.14 (+1.8%) | +1.11 |
+| TSLA | deck Harami up | 2026-11-10 | 374.80 | 369.36 | 338.15 | $-125.12 (-1.4%) | -0.15 |
+| UPS | deck Harami up | 2026-11-25 | 110.52 | 115.75 | 105.67 | $+5.23 (+4.7%) | +1.08 |
+| WMT | deck Gap up up | 2026-11-10 | 126.04 | 125.27 | 123.03 | $-52.36 (-0.6%) | -0.26 |
 
 **Closed trades by what opened them**
 
@@ -75,7 +76,7 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 | deck Bull flag up | 4 | 25% | -0.26 | $-26.31 |
 | deck Bull pennant up | 3 | 33% | -0.32 | $-608.11 |
 | deck Bullish engulfing up | 2 | 50% | -0.02 | $-43.92 |
-| deck Descending triangle up | 1 | 100% |  | $+301.44 |
+| deck Descending triangle up | 2 | 50% | -1.01 | $+296.49 |
 | deck Falling wedge up | 1 | 0% | -1.01 | $-293.88 |
 | deck Gap down down | 1 | 100% |  | $+1,135.72 |
 | deck Gap up up | 7 | 29% | -0.68 | $-2,662.23 |
@@ -92,6 +93,7 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 
 | Symbol | Opened by | In | Out | Entry | Exit | P/L | R |
 |---|---|---|---|---|---|---|---|
+| UNP | deck Descending triangle up | 2026-12-07 | 2026-12-07 | 305.09 | 300.14 | $-4.95 (-1.6%) | -1.01 |
 | GM | deck Harami up | 2026-11-27 | 2026-12-04 | 85.51 | 84.09 | $-1.42 (-1.7%) | -0.20 |
 | MO | deck Gap up up | 2026-11-12 | 2026-11-19 | 78.34 | 74.60 | $-14.94 (-4.8%) | -1.06 |
 | MCD | deck Gap up up | 2026-11-10 | 2026-11-19 | 282.55 | 268.90 | $-928.49 (-4.8%) | -1.02 |
@@ -101,4 +103,3 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 | BMY | deck Ascending triangle up | 2026-11-05 | 2026-11-06 | 64.46 | 61.83 | $-838.97 (-4.1%) | -1.03 |
 | MO | deck Gap up up | 2026-11-05 | 2026-11-06 | 78.09 | 75.11 | $-783.07 (-3.8%) | -1.26 |
 | MDLZ | deck Gap up up | 2026-11-05 | 2026-11-06 | 67.96 | 64.90 | $-927.18 (-4.5%) | -1.04 |
-| GM | deck Triple bottom up | 2026-11-05 | 2026-11-05 | 93.19 | 88.71 | $-985.60 (-4.8%) | -1.00 |
