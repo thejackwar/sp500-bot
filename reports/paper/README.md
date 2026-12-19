@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-17 19:36 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
+Updated 2026-12-18 19:30 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
 Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positions), `<account>_equity.csv` (account value per day vs SPY).
 
 ## Breakout bot (stocks + crypto)
@@ -8,7 +8,7 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 | | |
 |---|---|
 | Account value | $100,836.27 (+0.0% today) |
-| Since 12 Oct 2026 | +0.8% (SPY -7.6%) |
+| Since 12 Oct 2026 | +0.8% (SPY -6.2%) |
 | Worst drop from a high | -2.5% |
 | Closed trades | 29, win 66%, avg +0.21R, profit factor 1.23, $+844.92 |
 | Open positions | 0 ($+0.00 not yet realised, 0% invested) |
@@ -40,20 +40,22 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 
 | | |
 |---|---|
-| Account value | $92,176.16 (+0.5% today) |
-| Since 15 Oct 2026 | -7.8% (SPY -6.8%) |
-| Worst drop from a high | -10.5% |
+| Account value | $93,669.01 (+1.7% today) |
+| Since 15 Oct 2026 | -6.3% (SPY -5.4%) |
+| Worst drop from a high | -9.0% |
 | Closed trades | 64, win 33%, avg -0.13R, profit factor 0.53, $-8,628.03 |
-| Open positions | 4 ($+180.23 not yet realised, 27% invested) |
+| Open positions | 6 ($+1,673.08 not yet realised, 48% invested) |
 
 **Open positions**
 
 | Symbol | Opened by | Since | Entry | Now | Stop | P/L | R |
 |---|---|---|---|---|---|---|---|
-| CMCSA | deck Harami up | 2026-11-05 | 25.08 | 25.80 | 23.10 | $+264.33 (+2.9%) | +0.36 |
-| PANW | deck Gap up up | 2026-12-04 | 470.70 | 467.01 | 386.45 | $-55.35 (-0.8%) | -0.04 |
-| TSLA | deck Harami up | 2026-11-10 | 374.80 | 373.60 | 338.15 | $-27.60 (-0.3%) | -0.03 |
-| UPS | deck Harami up | 2026-11-25 | 110.52 | 109.37 | 105.67 | $-1.15 (-1.0%) | -0.24 |
+| ANET | deck Rectangle up | 2026-12-18 | 219.85 | 227.30 | 206.22 | $+312.98 (+3.4%) | +0.55 |
+| BRK.B | deck Piercing line up | 2026-12-18 | 568.38 | 576.99 | 549.59 | $+137.76 (+1.5%) | +0.46 |
+| CMCSA | deck Harami up | 2026-11-05 | 25.08 | 26.42 | 23.10 | $+491.87 (+5.3%) | +0.68 |
+| PANW | deck Gap up up | 2026-12-04 | 470.70 | 491.55 | 386.45 | $+312.75 (+4.4%) | +0.25 |
+| TSLA | deck Harami up | 2026-11-10 | 374.80 | 392.99 | 338.15 | $+418.34 (+4.8%) | +0.50 |
+| UPS | deck Harami up | 2026-11-25 | 110.52 | 109.90 | 105.67 | $-0.62 (-0.6%) | -0.13 |
 
 **Closed trades by what opened them**
 
