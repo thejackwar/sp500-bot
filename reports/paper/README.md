@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-22 20:25 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
+Updated 2026-12-23 20:29 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
 Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positions), `<account>_equity.csv` (account value per day vs SPY).
 
 ## Breakout bot (stocks + crypto)
@@ -8,7 +8,7 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 | | |
 |---|---|
 | Account value | $100,836.27 (+0.0% today) |
-| Since 12 Oct 2026 | +0.8% (SPY -6.0%) |
+| Since 12 Oct 2026 | +0.8% (SPY -5.3%) |
 | Worst drop from a high | -2.5% |
 | Closed trades | 29, win 66%, avg +0.21R, profit factor 1.23, $+844.92 |
 | Open positions | 0 ($+0.00 not yet realised, 0% invested) |
@@ -40,29 +40,29 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 
 | | |
 |---|---|
-| Account value | $93,780.78 (+0.2% today) |
-| Since 15 Oct 2026 | -6.2% (SPY -5.3%) |
-| Worst drop from a high | -8.9% |
+| Account value | $94,456.33 (+0.7% today) |
+| Since 15 Oct 2026 | -5.5% (SPY -4.5%) |
+| Worst drop from a high | -8.2% |
 | Closed trades | 65, win 32%, avg -0.14R, profit factor 0.53, $-8,761.36 |
-| Open positions | 13 ($+1,918.39 not yet realised, 100% invested) |
+| Open positions | 13 ($+2,593.95 not yet realised, 100% invested) |
 
 **Open positions**
 
 | Symbol | Opened by | Since | Entry | Now | Stop | P/L | R |
 |---|---|---|---|---|---|---|---|
-| AMT | deck Triple bottom up | 2026-12-21 | 197.99 | 200.66 | 196.12 | $+125.49 (+1.4%) | +1.43 |
-| ANET | deck Rectangle up | 2026-12-18 | 219.85 | 226.95 | 206.22 | $+298.28 (+3.2%) | +0.52 |
-| BRK.B | deck Piercing line up | 2026-12-18 | 568.38 | 584.28 | 549.59 | $+254.40 (+2.8%) | +0.85 |
-| CMCSA | deck Harami up | 2026-11-05 | 25.08 | 26.84 | 23.10 | $+646.01 (+7.0%) | +0.89 |
-| DHR | deck Triple bottom up | 2026-12-22 | 240.58 | 237.43 | 233.14 | $-116.51 (-1.3%) | -0.42 |
-| GM | deck Triple bottom up | 2026-12-22 | 91.51 | 89.50 | 85.74 | $-12.07 (-2.2%) | -0.35 |
-| PANW | deck Gap up up | 2026-12-04 | 470.70 | 493.44 | 386.45 | $+341.16 (+4.8%) | +0.27 |
-| SBUX | deck Bullish engulfing up | 2026-12-21 | 104.59 | 104.62 | 100.11 | $+2.76 (+0.0%) | +0.01 |
-| T | deck Triple bottom up | 2026-12-21 | 23.65 | 23.92 | 22.68 | $+107.19 (+1.1%) | +0.28 |
-| TMUS | deck Bullish engulfing up | 2026-12-21 | 167.23 | 168.00 | 152.37 | $+8.49 (+0.5%) | +0.05 |
-| TSLA | deck Harami up | 2026-11-10 | 374.80 | 392.50 | 338.15 | $+407.10 (+4.7%) | +0.48 |
-| TXN | deck Inverse head shoulders up | 2026-12-21 | 297.73 | 293.00 | 281.38 | $-146.58 (-1.6%) | -0.29 |
-| UPS | deck Harami up | 2026-11-25 | 110.52 | 113.19 | 105.67 | $+2.67 (+2.4%) | +0.55 |
+| AMT | deck Triple bottom up | 2026-12-21 | 197.99 | 201.18 | 196.12 | $+149.93 (+1.6%) | +1.71 |
+| ANET | deck Rectangle up | 2026-12-18 | 219.85 | 232.50 | 206.22 | $+531.38 (+5.8%) | +0.93 |
+| BRK.B | deck Piercing line up | 2026-12-18 | 568.38 | 585.75 | 549.59 | $+277.92 (+3.1%) | +0.92 |
+| CMCSA | deck Harami up | 2026-11-05 | 25.08 | 27.14 | 23.10 | $+756.11 (+8.2%) | +1.04 |
+| DHR | deck Triple bottom up | 2026-12-22 | 240.58 | 236.64 | 233.14 | $-145.74 (-1.6%) | -0.53 |
+| GM | deck Triple bottom up | 2026-12-22 | 91.51 | 90.79 | 85.74 | $-4.33 (-0.8%) | -0.13 |
+| PANW | deck Gap up up | 2026-12-04 | 470.70 | 496.27 | 386.45 | $+383.55 (+5.4%) | +0.30 |
+| SBUX | deck Bullish engulfing up | 2026-12-21 | 104.59 | 105.63 | 100.11 | $+92.88 (+1.0%) | +0.23 |
+| T | deck Triple bottom up | 2026-12-21 | 23.65 | 24.21 | 22.68 | $+222.32 (+2.4%) | +0.58 |
+| TMUS | deck Bullish engulfing up | 2026-12-21 | 167.23 | 169.76 | 152.37 | $+27.85 (+1.5%) | +0.17 |
+| TSLA | deck Harami up | 2026-11-10 | 374.80 | 393.90 | 338.15 | $+439.30 (+5.1%) | +0.52 |
+| TXN | deck Inverse head shoulders up | 2026-12-21 | 297.73 | 293.20 | 281.38 | $-140.38 (-1.5%) | -0.28 |
+| UPS | deck Harami up | 2026-11-25 | 110.52 | 113.68 | 105.67 | $+3.16 (+2.9%) | +0.65 |
 
 **Closed trades by what opened them**
 
