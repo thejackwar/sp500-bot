@@ -1,6 +1,6 @@
 # Paper trading report
 
-Updated 2026-12-24 20:21 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
+Updated 2026-12-25 20:12 New York time by `paper_report.py` (rebuilt from Alpaca every weekday after the close).
 Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positions), `<account>_equity.csv` (account value per day vs SPY).
 
 ## Breakout bot (stocks + crypto)
@@ -40,30 +40,30 @@ Files: `<account>_trades.csv` (closed trades), `<account>_open.csv` (open positi
 
 | | |
 |---|---|
-| Account value | $95,544.13 (+1.2% today) |
-| Since 15 Oct 2026 | -4.5% (SPY -3.8%) |
+| Account value | $95,571.68 (+0.0% today) |
+| Since 15 Oct 2026 | -4.4% (SPY -3.8%) |
 | Worst drop from a high | -7.2% |
 | Closed trades | 65, win 32%, avg -0.14R, profit factor 0.53, $-8,761.36 |
-| Open positions | 15 ($+3,681.74 not yet realised, 139% invested) |
+| Open positions | 15 ($+3,709.31 not yet realised, 139% invested) |
 
 **Open positions**
 
 | Symbol | Opened by | Since | Entry | Now | Stop | P/L | R |
 |---|---|---|---|---|---|---|---|
 | AMT | deck Triple bottom up | 2026-12-21 | 197.99 | 204.29 | 196.12 | $+296.10 (+3.2%) | +3.37 |
-| ANET | deck Rectangle up | 2026-12-18 | 219.85 | 235.16 | 206.22 | $+643.18 (+7.0%) | +1.12 |
-| BRK.B | deck Piercing line up | 2026-12-18 | 568.38 | 587.65 | 549.59 | $+308.32 (+3.4%) | +1.03 |
-| CMCSA | deck Harami up | 2026-11-05 | 25.08 | 27.38 | 23.10 | $+844.19 (+9.2%) | +1.16 |
+| ANET | deck Rectangle up | 2026-12-18 | 219.85 | 234.54 | 206.22 | $+617.06 (+6.7%) | +1.08 |
+| BRK.B | deck Piercing line up | 2026-12-18 | 568.38 | 587.84 | 549.59 | $+311.36 (+3.4%) | +1.04 |
+| CMCSA | deck Harami up | 2026-11-05 | 25.08 | 27.36 | 23.10 | $+836.85 (+9.1%) | +1.15 |
 | DHR | deck Triple bottom up | 2026-12-22 | 240.58 | 239.49 | 233.14 | $-40.29 (-0.5%) | -0.15 |
-| GM | deck Triple bottom up | 2026-12-22 | 91.51 | 91.61 | 85.74 | $+0.59 (+0.1%) | +0.02 |
-| LMT | deck Symmetrical triangle up | 2026-12-24 | 620.59 | 624.25 | 615.51 | $+109.88 (+0.6%) | +0.72 |
-| PANW | deck Gap up up | 2026-12-04 | 470.70 | 502.70 | 386.45 | $+480.00 (+6.8%) | +0.38 |
-| PEP | deck Falling wedge up | 2026-12-24 | 140.17 | 141.70 | 138.66 | $+206.19 (+1.1%) | +1.01 |
+| GM | deck Triple bottom up | 2026-12-22 | 91.51 | 91.67 | 85.74 | $+0.95 (+0.2%) | +0.03 |
+| LMT | deck Symmetrical triangle up | 2026-12-24 | 620.59 | 624.79 | 615.51 | $+126.08 (+0.7%) | +0.83 |
+| PANW | deck Gap up up | 2026-12-04 | 470.70 | 500.95 | 386.45 | $+453.75 (+6.4%) | +0.36 |
+| PEP | deck Falling wedge up | 2026-12-24 | 140.17 | 141.93 | 138.66 | $+237.24 (+1.2%) | +1.16 |
 | SBUX | deck Bullish engulfing up | 2026-12-21 | 104.59 | 106.66 | 100.11 | $+184.32 (+2.0%) | +0.46 |
-| T | deck Triple bottom up | 2026-12-21 | 23.65 | 24.44 | 22.68 | $+313.07 (+3.3%) | +0.81 |
-| TMUS | deck Bullish engulfing up | 2026-12-21 | 167.23 | 172.75 | 152.37 | $+60.74 (+3.3%) | +0.37 |
-| TSLA | deck Harami up | 2026-11-10 | 374.80 | 392.14 | 338.15 | $+398.82 (+4.6%) | +0.47 |
-| TXN | deck Inverse head shoulders up | 2026-12-21 | 297.73 | 293.60 | 281.38 | $-127.98 (-1.4%) | -0.25 |
+| T | deck Triple bottom up | 2026-12-21 | 23.65 | 24.44 | 22.68 | $+313.63 (+3.3%) | +0.81 |
+| TMUS | deck Bullish engulfing up | 2026-12-21 | 167.23 | 172.89 | 152.37 | $+62.28 (+3.4%) | +0.38 |
+| TSLA | deck Harami up | 2026-11-10 | 374.80 | 393.52 | 338.15 | $+430.56 (+5.0%) | +0.51 |
+| TXN | deck Inverse head shoulders up | 2026-12-21 | 297.73 | 293.69 | 281.38 | $-125.19 (-1.4%) | -0.25 |
 | UPS | deck Harami up | 2026-11-25 | 110.52 | 115.13 | 105.67 | $+4.61 (+4.2%) | +0.95 |
 
 **Closed trades by what opened them**
